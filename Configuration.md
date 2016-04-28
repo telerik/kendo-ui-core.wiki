@@ -58,7 +58,7 @@ Nested configuration settings can be reused by extracting them in an common clas
 
 > **Important**
 > 
-> The class name should end with Options, e.g. FillOptions, StrokeOptions.
+> The class name should end with `Options` such as `FillOptions` and `StrokeOptions`.
 
 For example, the [`Circle.fill`](http://docs.telerik.com/kendo-ui/api/dataviz/drawing/circle#configuration-fill) and [`Path.fill`](http://docs.telerik.com/kendo-ui/api/dataviz/drawing/path#configuration-fill) share a common [`FillOptions`](http://docs.telerik.com/kendo-ui/api/dataviz/drawing/fill-options) class.
 
@@ -68,5 +68,6 @@ For example, the [`Circle.fill`](http://docs.telerik.com/kendo-ui/api/dataviz/dr
 ## Configuration
 
 ### fill `kendo.dataviz.drawing.FillOptions`
+
 The fill options of the shape.
 ```
