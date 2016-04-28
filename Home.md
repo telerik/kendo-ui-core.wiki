@@ -15,3 +15,4 @@ Authoring guidelines for the Kendo UI API docs.
   - [[Events]]
 - [[Code Examples]]
 - [[Types]]
+- [[Contributors]]
