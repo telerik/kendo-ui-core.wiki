@@ -1,8 +1,8 @@
 The API reference contains the following sections (note order):
-- [[Documentation:-Configuration]]
-- [[Documentation:-Fields]]
-- [[Documentation:-Methods]]
-- [[Documentation:-Events]]
+- [[Configuration]]
+- [[Fields]]
+- [[Methods]]
+- [[Events]]
 
 These should be **H2** sections (`##` in markdown terms).
 Sections should be omitted if they don't have any members.
