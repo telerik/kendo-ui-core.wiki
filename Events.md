@@ -1,8 +1,12 @@
-The `Events` section shows all events supported by a widget or component. Document the event arguments. Include at least the sender field. Also mention in the event description that:
+The **Events** section shows all events supported by a widget or component. 
 
-"The event handler function context (available via the `this` keyword) will be set to the widget instance."
+Document the event arguments. Include at least the sender field. 
 
-Here is an example of event definition:
+In the event description, mention the statement below.
+
+`The event handler function context (available via the `this` keyword) will be set to the widget instance.`
+
+**EXAMPLE**
 
 ```
 ### columnShow
@@ -15,13 +19,13 @@ The event handler function context (available via the `this` keyword) will be se
 
 ##### e.column `Object`
 
-A JavaScript object which represents the [column](#configuration-columns) configuration.
+A JavaScript object which represents the [`column`](#configuration-columns) configuration.
 
 ##### e.sender `kendo.ui.Grid`
 
 The widget instance which fired the event.
 
-#### Example - subscribe to the "columnShow" event during initialization
+#### Example - subscribe to the `columnShow` event during initialization
 
     <div id="grid"></div>
     <script>
@@ -41,7 +45,7 @@ The widget instance which fired the event.
     });
     </script>
 
-#### Example - subscribe to the "columnShow" event after initialization
+#### Example - subscribe to the `columnShow` event after initialization
 
     <div id="grid"></div>
     <script>
@@ -65,6 +69,10 @@ The widget instance which fired the event.
 
 ```
 
-Events are defined in a `###` section. Event arguments are listed as `#####` sections similar to configuration options. There should be a `#### Event Data` section if the event has any event arguments. If there are no event arguments don't add such a section.
+Events are defined in a `###` section. 
 
-The event description must start with "Fired". Use "fired" instead of "triggered" or "raised".
+Event arguments are listed as `#####` sections similar to the configuration options. 
+
+There should be a `#### Event Data` section if the event has any event arguments. Do not add such a section if there are no event arguments.
+
+The event description must start with `Fired`. Use `fired` instead of `triggered` or `raised`.
