@@ -1,4 +1,8 @@
-The `Methods` section shows the methods of a widget or component. Document the parameters, return value and examples (in that order). Here is an example:
+The **Methods** section shows the methods of a widget or component. 
+
+Document the parameters, return value, and examples in that order. 
+
+**EXAMPLE**
 
 ```
 ### dataItem
@@ -39,4 +43,9 @@ A zero-based index of the data record. Illustrates the documentation of optional
     </script>
 
 ```
-The example is defined in a `####` section. The method parameters are specified similar to configuration options. However they are defined in `#####` sections. The result of the method is specified in the `#### Returns` section. Its description must begin with a code block showing the type of the result (required for code generation).
+
+The example is defined in a `####` section. 
+
+The method parameters are specified similar to the configuration options. However, they are defined in `#####` sections.
+
+The result of the method is specified in the `#### Returns` section. Its description must begin with a code block showing the type of the result, which is required for code generation.
