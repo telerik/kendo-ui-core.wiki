@@ -8,6 +8,7 @@ Include **Fields** immediately after **[[Configuration]]**.
 ## Fields
 
 ### dataSource `kendo.data.DataSource`
+
 The [data source](/api/javascript/data/datasource) of the widget.
 Configured via the [dataSource](#configuration-dataSource) option.
 
