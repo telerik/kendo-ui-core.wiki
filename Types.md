@@ -26,7 +26,7 @@ Below are listed the supported types.
 
 Multiple types are separated by using a `|` (pipe). 
 
-**EXAMPLES**
+**EXAMPLE**
 
 ```
 ### item `Number|Element|jQuery`
