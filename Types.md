@@ -1,8 +1,14 @@
-Many of the sections have a mandatory "type" - configuration options, event arguments, method parameters and fields. The type is specified in a code block e.g. `String`. The type is **case sensitive**. 
+Many of the sections have a mandatory type&mdash;configuration options, event arguments, method parameters, and fields. 
 
-## Supported types
+The type is specified in a code block&mdash;for example, `String`. 
 
-The supported types are:
+> **Important** 
+>
+> The type is case sensitive. 
+
+## Supported Types
+
+Below are listed the supported types.
 
 * String
 * Number
@@ -11,14 +17,16 @@ The supported types are:
 * Function
 * Date
 * Boolean
-* jQuery - the result of a jQuery operation
-* jqXHR - the jQuery version of the XMLHttpRequest 
-* Element - a DOM element
-* fully qualified Kendo object e.g. `kendo.data.ObservableObject`
+* jQuery&mdash;The result of a jQuery operation.
+* jqXHR&mdash;The jQuery version of the `XMLHttpRequest`.
+* Element&mdash;A DOM element.
+* Fully qualified Kendo UI object&mdash;for example, `kendo.data.ObservableObject`.
 
-## Multiple types
+## Multiple Types
 
-Multiple types are separated via `|`. Here are a few examples:
+Multiple types are separated by using a `|` (pipe). 
+
+**EXAMPLES**
 
 ```
 ### item `Number|Element|jQuery`
@@ -31,11 +39,13 @@ Multiple types are separated via `|`. Here are a few examples:
 
 ```
 
-## Automatic linking
+## Automatic Linking
 
-Types names in declarations will be linked to their corresponding article.
+The names of types in declarations will be linked to their corresponding article.
 
-Mappings defined in `_config.yml` can be used to link to external resource or for types that fail to link automatically:
+Mappings defined in `_config.yml` can be used to link to external resources or for types that fail to link automatically.
+
+**EXAMPLE**
 
 ````
 type_links
