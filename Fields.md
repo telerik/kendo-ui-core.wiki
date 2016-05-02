@@ -1,7 +1,8 @@
-The Fields section lists the commonly used fields of a widget or a component.
-Put Fields immediately after [[Documentation:-Configuration]].
+The **Fields** section lists the commonly used fields of a widget or a component.
 
-Example:
+Include **Fields** immediately after **[[Configuration]]**.
+
+**EXAMPLE**
 
 ```
 ## Fields
