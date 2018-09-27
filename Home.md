@@ -1,10 +1,12 @@
-### Markdown Fundamentals
+## Markdown Fundamentals
+
 Get started with Markdown and GHFM.
 
 - [Markdown Basics](https://help.github.com/articles/markdown-basics)
 - [GitHub Flavored Markdown](https://help.github.com/articles/github-flavored-markdown)
 
-### Kendo UI API Reference Documentation
+## Kendo UI API Reference Documentation
+
 Authoring guidelines for the Kendo UI API docs.
 
 - [[Directory Structure and Metadata]]
