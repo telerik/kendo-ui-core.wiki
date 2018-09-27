@@ -1,8 +1,10 @@
-[Markdown Fundamentals](https://github.com/telerik/kendo-ui-core/wiki#markdown-fundamentals)
+**Markdown Fundamentals**
+
 * [Markdown Basics](https://help.github.com/articles/getting-started-with-writing-and-formatting-on-github/)
 * [GitHub Flavored Markdown](https://help.github.com/categories/writing-on-github/)
 
-[Kendo UI API Reference Documentation](https://github.com/telerik/kendo-ui-core/wiki#kendo-ui-api-reference-documentation)
+**Kendo UI API Reference Documentation**
+
 * [Directory Structure and Metadata](https://github.com/telerik/kendo-ui-core/wiki/Directory-Structure-and-Metadata)
 * [Topic Sections](https://github.com/telerik/kendo-ui-core/wiki/Topic-Sections)
     * [Configuration](https://github.com/telerik/kendo-ui-core/wiki/Configuration)
