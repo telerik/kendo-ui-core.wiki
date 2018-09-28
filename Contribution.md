@@ -2,4 +2,4 @@ The Kendo UI for jQuery documentation is a unique platform which encourages the 
 
 Each community member can improve the documentation by submitting a pull request and have their changes included in the official [docs.kendoui.com](http://docs.kendoui.com) website. 
 
-* [Available ways to contribute](https://docs.telerik.com/kendo-ui/updates/contribution-to-documents)
+* [Available ways to contribute (Official Kendo UI for jQuery documentation)](https://docs.telerik.com/kendo-ui/updates/contribution-to-documents)
