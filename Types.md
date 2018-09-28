@@ -1,4 +1,4 @@
-Many of the sections in the Kendo UI Core API documentation require you to set a mandatory type&mdash;configuration options, event arguments, method parameters, and fields. The types are specified in a code block&mdash;for example, `String`. 
+Many of the sections in the Kendo UI Core API documentation require you to set a mandatory type&mdash;configuration options, event arguments, method parameters, and fields. Types are specified in code blocks&mdash;for example, `String`. 
 
 > Types are case-sensitive. 
 
