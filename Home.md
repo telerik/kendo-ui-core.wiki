@@ -15,6 +15,6 @@ Authoring guidelines for the Kendo UI API docs.
   - [[Fields]]
   - [[Methods]] 
   - [[Events]]
-- [[Code Examples]]
+- [[Code Samples]]
 - [[Types]]
 - [[Contributors]]
