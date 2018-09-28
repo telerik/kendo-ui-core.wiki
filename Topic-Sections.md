@@ -1,34 +1,24 @@
-Below is the list of sections that the API reference documentation contains. Note their order.
+The sections of the Kendo UI Core API documentation should be implemented under the `H2` heading (`##` in Markdown). Omit the sections without members. 
+
+The Kendo UI Core API documentation contains the following sections which have to appear in the following order.
 
 - [[Configuration]]
 - [[Fields]]
 - [[Methods]]
 - [[Events]]
 
-These should be implemented as `H2` sections&mdash;`##` in markdown terms. If sections do have no members, omit them. 
-
 ## Subsections
 
-Every `##` section contains `###` subsections, which list the configuration options, methods, or events. Those subsections may have subsections of their own&mdash;method parameters, examples, or event arguments.
+Every `##` section contains `###` subsections which list the configuration options, methods, or events. Those subsections may have subsections of their own&mdash;method parameters, examples, or event arguments.
 
 ## Order
 
-All subsections must be listed in alphabetical order.
-
-There is a handy ruby script which does that automatically.
-
-**EXAMPLE**
-
-`ruby api_sort.rb api/javascript/dataviz/ui/chart`
+List all subsections in alphabetical order by using the `ruby api_sort.rb api/javascript/dataviz/ui/chart` Ruby script. 
 
 ## Links
 
-As multiple widgets often share the same events or methods, provide the convention demonstrated below when linking methods, events, or configuration options.
+As multiple widgets often share the same events or methods, provide the following conventions when you link methods, events, or configuration options.
 
-**EXAMPLE**
-
-`[filterable](#configuration-filterable)` 
-
-`[addRow](#methods-addRow)`
-
-`[cancel](#events-cancel)`
+* `[filterable](#configuration-filterable)` 
+* `[addRow](#methods-addRow)`
+* `[cancel](#events-cancel)`
