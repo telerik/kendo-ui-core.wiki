@@ -3,7 +3,7 @@
 - [Markdown Basics (Official GitHub Documentation)](https://help.github.com/articles/markdown-basics)
 - [GitHub Flavored Markdown (Official GitHub Documentation)](https://help.github.com/articles/github-flavored-markdown)
 
-**Kendo UI API Documentation**
+**Kendo UI Core API Documentation**
 
 * [Directory Structure and Metadata](https://github.com/telerik/kendo-ui-core/wiki/Directory-Structure-and-Metadata)
 * [Topic Sections](https://github.com/telerik/kendo-ui-core/wiki/Topic-Sections)
