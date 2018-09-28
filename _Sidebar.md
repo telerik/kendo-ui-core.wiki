@@ -13,4 +13,4 @@
     * [Events](https://github.com/telerik/kendo-ui-core/wiki/Events)
 * [Code Samples](https://github.com/telerik/kendo-ui-core/wiki/Code-Samples)
 * [Types](https://github.com/telerik/kendo-ui-core/wiki/Types)
-* [Contributors](https://github.com/telerik/kendo-ui-core/wiki/Contributors)
+* [Contribution](https://github.com/telerik/kendo-ui-core/wiki/Contribution)
