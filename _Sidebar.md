@@ -11,6 +11,6 @@
     * [Fields](https://github.com/telerik/kendo-ui-core/wiki/Fields)
     * [Methods](https://github.com/telerik/kendo-ui-core/wiki/Methods)
     * [Events](https://github.com/telerik/kendo-ui-core/wiki/Events)
-* [Code Examples](https://github.com/telerik/kendo-ui-core/wiki/Code-Examples)
+* [Code Samples](https://github.com/telerik/kendo-ui-core/wiki/Code-Samples)
 * [Types](https://github.com/telerik/kendo-ui-core/wiki/Types)
 * [Contributors](https://github.com/telerik/kendo-ui-core/wiki/Contributors)
