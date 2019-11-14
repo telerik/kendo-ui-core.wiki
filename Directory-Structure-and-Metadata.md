@@ -2,7 +2,7 @@ The Kendo UI Core API reference is parsed and thus must stick to certain rules.
 
 ## File Naming
 
-The API reference for a certain component, be it a widget or a class, should be named after the component and placed in the right directory. For example, the API reference for the Kendo UI Grid widget is stored in the [`api/javascript/ui/grid.md`](https://github.com/telerik/kendo-ui-core/blob/master/docs/api/javascript/ui/grid.md) file. The data source API is located in located in the `api/javascript/data/datasource.md` file.
+The API reference for a certain component, be it a widget or a class, should be named after the component and placed in the right directory. For example, the API reference for the Kendo UI Grid widget is stored in the [`api/javascript/ui/grid.md`](https://github.com/telerik/kendo-ui-core/blob/master/docs/api/javascript/ui/grid.md) file. The data source API is located in the `api/javascript/data/datasource.md` file.
 
 ## Metadata
 
