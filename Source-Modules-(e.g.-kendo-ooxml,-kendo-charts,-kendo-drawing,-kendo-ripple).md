@@ -1,5 +1,4 @@
 # Source Modules
-(e.g. kendo-ooxml, kendo-charts, kendo-drawing, kendo-ripple)
 
 Tooling necessary to sync code that lives in external modules.
 
